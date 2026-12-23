@@ -8,6 +8,14 @@
 <link rel="icon" href="favicon.ico" type="image/x-icon">
 <link rel="stylesheet" type="text/css" href="css/bootstrap.css">
 <link rel="stylesheet" type="text/css" href="css/custom.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B4P00WKYEW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B4P00WKYEW');
+</script>
 </head>
 <body>
 <div class="container_wrapper">
@@ -106,15 +114,15 @@
                 </div>
               </div>
 
-<form action="https://api.web3forms.com/submit" method="POST">
+<form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
   <input type="hidden" name="access_key" value="cd8b72d2-3d17-4005-b941-3db8837bf766">
   <h5>Name</h5>
-  <input type="text" name="name" required><br>
+  <input type="text" name="name" required>
   <h5>Email</h5>
-  <input type="email" name="email" required><br>
+  <input type="email" name="email" required>
   <h5>Message</h5>
-  <textarea name="message" required></textarea><br>
-  <button type="submit">Submit Form</button><br>
+  <textarea name="message" required></textarea>
+  <button type="submit">Submit Form</button>
 </form>
 
           </div>

@@ -9,7 +9,7 @@
 
 html, body {
 	height: 100% !important;
-	font-family: "Roboto Regular"!important;
+	font-family: 'Roboto', sans-serif !important;
 	background: #ffffff; /* Old browsers */
 	background: -moz-radial-gradient(center, ellipse cover, #ffffff 0%, #abc5cb 100%); /* FF3.6+ */
 	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, #ffffff), color-stop(100%, #abc5cb)); /* Chrome,Safari4+ */
@@ -130,17 +130,22 @@ img {
 .th_edit {
 	border-bottom-style: solid;
 	border-bottom-width: 1px;
-	font-family: "Roboto Bold";
+	font-family: 'Roboto', sans-serif;
+	font-weight: 700;
  }
+.embed-responsive video.embed-responsive-item {
+	background-color: #000;
+	object-fit: contain;
+}
 .center_row{
 	margin-left: auto;
 	margin-right: auto;
 }
-/* iphone----------- */
-@media only screen and (min-device-width : 320px) and (max-device-width : 480px) {
+/* Mobile ----------- */
+@media only screen and (max-width: 767px) {
 html, body {
 	height: 100%;
-	font-family: "Roboto Regular";
+	font-family: 'Roboto', sans-serif;
 	font-size: 12px;
 	line-height: 1.5;
 	background: #ffffff
@@ -185,11 +190,11 @@ html, body {
 }
 }
 
-/* iPads (landscape) ----------- */
-@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : landscape) {
+/* Tablets (landscape) ----------- */
+@media only screen and (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
 html, body {
 	height: 100%;
-	font-family: "Roboto Regular";
+	font-family: 'Roboto', sans-serif;
 	font-size: 12px;
 	line-height: 1.5;
 }
@@ -234,12 +239,12 @@ html, body {
 
 }
 
-/* iPads (portrait) ----------- */
-@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : portrait) {
+/* Tablets (portrait) ----------- */
+@media only screen and (min-width: 768px) and (max-width: 1024px) and (orientation: portrait) {
 html, body {
 	background: #ffffff; /* Old browsers */
 	height: 100%;
-	font-family: "Roboto Regular";
+	font-family: 'Roboto', sans-serif;
 	font-size: 12px;
 	line-height: 1.5;
 }

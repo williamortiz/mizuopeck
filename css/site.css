@@ -1,5 +1,4 @@
 @charset "UTF-8";
-@import url("../webfonts/Roboto_Regular/stylesheet.css");
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 * {
 	font-family: 'Roboto', sans-serif;
@@ -10,7 +9,7 @@ html, body {
 	margin-top: 0px;
 	margin-bottom: 30px;
 	height: 100%;
-	font-family: "Roboto Regular";
+	font-family: 'Roboto', sans-serif;
 	background: #ffffff; /* Old browsers */
 	background: -moz-radial-gradient(center, ellipse cover, #ffffff 0%, #abc5cb 100%); /* FF3.6+ */
 	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, #ffffff), color-stop(100%, #abc5cb)); /* Chrome,Safari4+ */
@@ -44,13 +43,45 @@ html, body {
 }
 .gallery{
 	display: block;
-	max-height: 100vmax;
 	height: auto;
 	min-height: 100%;
+	padding-bottom: 30px;
+}
+
+.gallery-container {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.gallery .thumb-col {
+	margin-bottom: 20px;
+}
+
+.gallery .thumb-link {
+	display: block;
 }
 
 .gallery .thumb {
-	margin: 20px auto;
+	width: 100%;
+	height: 180px;
+	object-fit: cover;
+	object-position: center top;
+	margin: 0 auto;
+	transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.gallery .thumb-link:hover .thumb {
+	opacity: 0.9;
+	transform: scale(1.02);
+}
+
+#blueimp-gallery {
+	background: rgba(0, 0, 0, 0.92);
+	transition: opacity 0.15s ease;
+}
+
+#blueimp-gallery > .slides > .slide > .slide-content {
+	transition: opacity 0.15s ease;
 }
 
 .gallery .error-wrapper {
@@ -88,7 +119,7 @@ footer .flickr-notice {
 @media only screen and (min-device-width : 320px) and (max-device-width : 480px) {
 html, body {
 	height: 100%;
-	font-family: "Roboto Regular";
+	font-family: 'Roboto', sans-serif;
 	font-size: 12px;
 	line-height: 1.5;
 	background: #ffffff
@@ -112,7 +143,7 @@ html, body {
 @media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : landscape) {
 html, body {
 	height: 100%;
-	font-family: "Roboto Regular";
+	font-family: 'Roboto', sans-serif;
 	font-size: 12px;
 	line-height: 1.5;
 }
@@ -135,7 +166,7 @@ html, body {
 html, body {
 	background: #ffffff; /* Old browsers */
 	height: 100%;
-	font-family: "Roboto Regular";
+	font-family: 'Roboto', sans-serif;
 	font-size: 12px;
 	line-height: 1.5;
 }
